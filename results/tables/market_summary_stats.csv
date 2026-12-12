@@ -1,2 +1,2 @@
 Total Hourly Rows,Mean Price ($/MWh),Median Price ($/MWh),Std Dev ($/MWh),Min Price ($/MWh),Max Price ($/MWh),Negative Price Count,Negative Price Frequency (%),Spike Count (> $100/MWh),Spike Frequency (%)
-153,25.31,24.24,14.11,-9.38,73.46,7,4.58,0,0.0
+153,23.31,21.53,14.4,-9.38,73.46,7,4.58,0,0.0
